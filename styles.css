@@ -1,0 +1,156 @@
+
+:root {
+  --primary-blue: #a3c4f3; 
+  --darker-blue: #6a9bd8; 
+  --text-dark: #333333; 
+  --text-light: #fff; 
+  --bg-white: #ffffff; 
+}
+
+body {
+  scroll-behavior: smooth;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark); 
+}
+
+/* 1. Navbar  */
+#main-navbar {
+  background-color: var(--darker-blue) !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#main-navbar .navbar-brand,
+#main-navbar .nav-link {
+  color: var(--text-light) !important;
+}
+
+#main-navbar .nav-link:hover {
+  color: var(--primary-blue) !important;
+}
+
+/* 2. Hero Section */
+#hero {
+  padding-top: 100px;
+  padding-bottom: 50px;
+  background-color: var(--primary-blue);
+}
+
+.profile-img {
+  border: 5px solid var(--text-light);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+#hero h1,
+#hero p {
+  color: var(--text-dark) !important;
+}
+
+.profile-img {
+  border: 5px solid var(--text-light);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem !important; 
+}
+
+#hero h1,
+#hero p {
+  color: var(--text-dark) !important; 
+}
+
+/* 3. About Section */
+#about {
+  background-color: var(--bg-white); 
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+#projects {
+  background-color: var(--primary-blue); 
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.project-card .card-title {
+  color: var(--darker-blue);
+}
+
+/* 5. Contact Section */
+#contact {
+  background-color: var(--bg-white); 
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.submit-btn {
+  /* Tombol Submit */
+  background-color: var(--darker-blue);
+  border-color: var(--darker-blue);
+  color: var(--text-light);
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-blue);
+  border-color: var(--primary-blue);
+  color: var(--text-dark);
+}
+
+      #about h2,
+      #projects h2 {,
+        color: var(--darker-blue);
+        position: relative;
+        padding-bottom: 0.5rem;
+      }
+
+      #contact h2 {
+        color: var(--text-dark); 
+        position: relative;
+        padding-bottom: 0.5rem;
+      }
+      
+      #about h2::after,
+      #projects h2::after,
+      #contact h2::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: 60px;
+        height: 3px;
+        background-color: var(--darker-blue);
+        border-radius: 2px;
+      }
+
+#about h2::after,
+#projects h2::after,
+#contact h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: var(--darker-blue);
+  border-radius: 2px;
+}
+
+/* 6. Footer Section */
+#main-footer {
+  background-color: var(--darker-blue);
+  color: var(--text-light);
+  margin-top: 0;
+}
+
+#main-footer .social-icons a {
+  color: var(--text-light);
+  transition: color 0.3s ease;
+}
+
+#main-footer .social-icons a:hover {
+  color: var(--primary-blue);
+}
